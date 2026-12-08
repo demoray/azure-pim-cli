@@ -7,7 +7,7 @@ keywords = ["azure"]
 license = "MIT"
 name = "azure-pim-cli"
 repository = "https://github.com/demoray/azure-pim-cli"
-version = "0.18.0"
+version = "0.19.0"
 default-run = "az-pim"
 
 [dependencies]
